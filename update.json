@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packageName": "com.ourmess.app",
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "minSdk": 26,
+  "url": "https://github.com/mehrab3d/our-mess-updates/releases/download/untagged-dbadcd4b1f614e811e13/Our-Mess-0.2.0.apk",
+  "sha256": "cbd21b0987bd3a5d945b27c6961613d95cb7e6e4d147cf301acfede7dff5ac42",
+  "size": 17825965,
+  "notes": "Our Mess 0.2.0\n\n- Check for updates from the welcome screen or Mess tools.\n- Download future APK updates directly inside the app.\n- Verify the download and signing certificate before Android installation.\n- Keep your existing accounts when installing over the previous version.\n\nInstall this version manually once to enable future in-app updates. Android will ask you to approve installation."
+}
